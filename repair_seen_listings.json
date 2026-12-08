@@ -36,9 +36,9 @@
   "last_heartbeat": "2026-11-23T19:42:38.545655+00:00",
   "marketplace_health": {
     "alo": {
-      "alerted": false,
-      "consecutive_failures": 2,
-      "last_error": "iPhone 13: RequestFailedError: alo: request failed after 3 attempt(s): HTTPSConnectionPool(host='www.alo.bg', port=443): Max retries exceeded with url: /obiavi/gsm-komunikacii/mobilni-telefoni-gsm/?q=iphone+13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alo.bg', port=443) at 0x75034be690d0>, 'Connection to www.alo.bg timed out. (connect timeout=20.0)'))"
+      "alerted": true,
+      "consecutive_failures": 3,
+      "last_error": "iPhone 13: RequestFailedError: alo: request failed after 3 attempt(s): HTTPSConnectionPool(host='www.alo.bg', port=443): Max retries exceeded with url: /obiavi/gsm-komunikacii/mobilni-telefoni-gsm/?q=iphone+13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alo.bg', port=443) at 0x7304f878c530>, 'Connection to www.alo.bg timed out. (connect timeout=20.0)'))"
     },
     "bazar": {
       "alerted": false,
@@ -292,6 +292,8 @@
       "11617244",
       "11618799",
       "11620710",
+      "11621160",
+      "11621761",
       "8715781",
       "9124596",
       "9174006",
@@ -4197,6 +4199,7 @@
       "57216253",
       "57216315",
       "57216322",
+      "57216503",
       "57216620",
       "57216764",
       "57216826",
@@ -4232,7 +4235,28 @@
       "57222628",
       "57222944",
       "57226078",
-      "57226663"
+      "57226663",
+      "57226750",
+      "57227496",
+      "57227817",
+      "57227847",
+      "57228200",
+      "57228216",
+      "57228219",
+      "57228270",
+      "57228850",
+      "57228959",
+      "57230055",
+      "57230566",
+      "57230879",
+      "57231006",
+      "57233676",
+      "57234502",
+      "57235385",
+      "57236013",
+      "57236157",
+      "57236653",
+      "57237458"
     ]
   },
   "version": 1
