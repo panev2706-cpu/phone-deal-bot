@@ -36,9 +36,9 @@
   "last_heartbeat": "2026-11-23T19:42:38.545655+00:00",
   "marketplace_health": {
     "alo": {
-      "alerted": true,
-      "consecutive_failures": 4,
-      "last_error": "iPhone 13: RequestFailedError: alo: request failed after 3 attempt(s): HTTPSConnectionPool(host='www.alo.bg', port=443): Max retries exceeded with url: /obiavi/gsm-komunikacii/mobilni-telefoni-gsm/?q=iphone+13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alo.bg', port=443) at 0x7e035c573e30>, 'Connection to www.alo.bg timed out. (connect timeout=20.0)')) | iPhone 13 Pro: RequestFailedError: alo: request failed after 3 attempt(s): HTTPSConnectionPool(host='www.alo.bg', port=443): Max"
+      "alerted": false,
+      "consecutive_failures": 0,
+      "last_error": null
     },
     "bazar": {
       "alerted": false,
@@ -292,6 +292,7 @@
       "11617244",
       "11618799",
       "11620710",
+      "11621011",
       "11621160",
       "11621761",
       "8715781",
@@ -4261,7 +4262,26 @@
       "57238687",
       "57238699",
       "57238708",
-      "57238710"
+      "57238710",
+      "57240080",
+      "57244151",
+      "57244198",
+      "57244234",
+      "57244852",
+      "57245736",
+      "57245818",
+      "57246226",
+      "57247553",
+      "57248105",
+      "57249286",
+      "57249303",
+      "57250022",
+      "57250044",
+      "57250046",
+      "57250049",
+      "57250070",
+      "57250081",
+      "57250395"
     ]
   },
   "version": 1
