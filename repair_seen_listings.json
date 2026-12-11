@@ -37,8 +37,8 @@
   "marketplace_health": {
     "alo": {
       "alerted": false,
-      "consecutive_failures": 1,
-      "last_error": "iPhone 14: RequestFailedError: alo: request failed after 3 attempt(s): HTTPSConnectionPool(host='www.alo.bg', port=443): Max retries exceeded with url: /obiavi/gsm-komunikacii/mobilni-telefoni-gsm/?q=iphone+14&page=2 (Caused by NewConnectionError(\"HTTPSConnection(host='www.alo.bg', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      "consecutive_failures": 0,
+      "last_error": null
     },
     "bazar": {
       "alerted": false,
@@ -295,6 +295,8 @@
       "11621011",
       "11621160",
       "11621761",
+      "11626009",
+      "11626546",
       "8715781",
       "9124596",
       "9174006",
@@ -4294,7 +4296,17 @@
       "57253676",
       "57255861",
       "57255925",
-      "57256013"
+      "57256013",
+      "57256413",
+      "57258087",
+      "57258451",
+      "57259061",
+      "57259256",
+      "57262527",
+      "57263673",
+      "57263691",
+      "57263920",
+      "57263960"
     ]
   },
   "version": 1
