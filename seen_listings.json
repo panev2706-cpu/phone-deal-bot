@@ -37,8 +37,8 @@
   "marketplace_health": {
     "alo": {
       "alerted": false,
-      "consecutive_failures": 0,
-      "last_error": null
+      "consecutive_failures": 1,
+      "last_error": "Samsung Galaxy S25 Ultra / \"s25 ultra\": RequestFailedError: alo: request failed after 3 attempt(s): HTTPSConnectionPool(host='www.alo.bg', port=443): Max retries exceeded with url: /obiavi/gsm-komunikacii/mobilni-telefoni-gsm/?q=s25+ultra (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alo.bg', port=443) at 0x7ea78ec05700>, 'Connection to www.alo.bg timed out. (connect timeout=20.0)'))"
     },
     "bazar": {
       "alerted": false,
@@ -410,6 +410,9 @@
       "11621761",
       "11622144",
       "11624844",
+      "11626009",
+      "11626546",
+      "11627386",
       "3332409",
       "4224764",
       "5594498",
@@ -6045,6 +6048,7 @@
       "56729145",
       "56729154",
       "56729159",
+      "56729231",
       "56730626",
       "56730648",
       "56731013",
@@ -7583,6 +7587,23 @@
       "57255925",
       "57256000",
       "57256013",
+      "57256413",
+      "57256828",
+      "57257188",
+      "57257351",
+      "57258087",
+      "57258451",
+      "57259061",
+      "57259256",
+      "57259875",
+      "57261066",
+      "57261389",
+      "57261894",
+      "57262527",
+      "57263673",
+      "57263691",
+      "57263920",
+      "57263960",
       "9013027"
     ]
   },
